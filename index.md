@@ -3,6 +3,6 @@
 
 <img width="480" height="416" alt="images" src="https://github.com/user-attachments/assets/f51490cd-5c20-419a-9bd4-d311da7d2514" />
 
-https://www.youtube.com/watch?v=o6-gts647uY
+[Goat Talk](https://www.youtube.com/watch?v=o6-gts647uY)
 
  
